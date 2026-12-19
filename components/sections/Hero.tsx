@@ -73,7 +73,7 @@ export const Hero = () => {
             {/* Headline */}
             <motion.div variants={itemVariants}>
               <p className="text-xl md:text-2xl text-gray-300 font-light leading-relaxed">
-                AI & Full-Stack | Founding Engineer @{' '}
+                AI & Full-Stack Engineer @{' '}
                 <span className="text-cyber-blue font-semibold">Shubhstra Tech</span>
               </p>
               <p className="text-gray-500 text-sm mt-2 font-mono">
@@ -104,7 +104,7 @@ export const Hero = () => {
                 View My Work
               </motion.a>
               <motion.a
-                href="https://drive.google.com/file/d/1CpMjpDUy2J7OH7M-OfAhgOu5N8QJkQLC/view?usp=sharing"
+                href="https://drive.google.com/file/d/1x04X-UhGZuTJiCcwc8aQ8kT8V_PFppTw/view?usp=sharing"
                 download
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
