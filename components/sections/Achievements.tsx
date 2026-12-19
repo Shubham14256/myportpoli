@@ -6,11 +6,11 @@ import { motion } from 'framer-motion'
 export const Achievements = () => {
   const achievements = [
     {
-      title: 'Founder of Govt. Regulated MSME',
-      description: 'Established Shubhstra Tech Services as an ISO-compliant, Government-Regulated Micro, Small & Medium Enterprise.',
-      icon: '🏢',
-      date: '2024',
-    },
+  title: 'Built an AI-Powered CRM',
+  description: 'Developed and deployed an AI-powered healthcare CRM actively used by 10 doctors, enabling automated WhatsApp appointment booking, real-time patient queue management, and intelligent follow-ups.',
+  icon: '🚀',
+  date: '2024',
+},
     {
       title: 'Finalist - Tech Sangam Hackathon',
       description: 'Reached finals at MIT ADT Pune with an innovative AI-powered logistics solution.',
