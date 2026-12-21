@@ -26,7 +26,7 @@ export const Projects = () => {
       tech: ['Next.js', 'Gemini API', 'Meta Cloud API', 'Supabase', 'Node.js'],
       gradient: 'from-green-400 to-emerald-500',
       highlights: ['WhatsApp Integration', 'Healthcare Grade', 'Automation'],
-      links: [{ label: 'View Project', url: 'https://youtube.com/shorts/LxAA_22gAUE?si=dx34QDAIDZhsFnds ', variant: 'secondary' }],
+      links: [{ label: 'View Project', url: 'https://drive.google.com/file/d/166av66StVRY8qLP_WliNfQnArUXIvkfK/view?usp=sharing ', variant: 'secondary' },{ label: 'Github', url: 'https://github.com/Shubham14256/HealthCare_AI_Whatsapp_CRM_Platform.git', variant: 'secondary' }],
     },
     {
       title: 'Shubhstra Properties — AI Real Estate CRM',
