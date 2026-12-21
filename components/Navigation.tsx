@@ -59,6 +59,20 @@ export const Navigation = () => {
           ))}
         </div>
 
+        {/*Github Button */ }
+         <motion.a
+          href="https://github.com/Shubham14256"
+          target="_blank"
+          rel="noopener noreferrer"
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          className="px-6 py-2 rounded-lg border border-cyber-blue/50 text-cyber-blue hover:bg-cyber-blue/10 font-medium text-sm transition-all"
+        >
+          GitHub
+        </motion.a>
+      </div>
+    </motion.nav>
+
         {/* CTA Button */}
         <motion.a
           href="https://wa.me/919021816728"
