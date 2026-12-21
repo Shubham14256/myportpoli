@@ -157,7 +157,7 @@ export const Hero = () => {
               <div className="relative w-full h-full rounded-2xl overflow-hidden border border-cyber-blue/30 glow-border group">
                 {/* Profile Image */}
                 <Image
-                  src="/profile.jpg"
+                  src="/Professional South Asian Headshot (1).png"
                   alt="Shubham Solat Profile"
                   fill
                   className="w-full h-full object-cover"
