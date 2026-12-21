@@ -6,7 +6,7 @@ import { motion } from 'framer-motion'
 export const Experience = () => {
   const experiences = [
     {
-      title: 'Founding Engineer & Lead Developer',
+      title: 'FullStack Engineer & Lead Developer',
       company: 'Shubhstra Tech Services',
       duration: 'Oct 2024 - Sep 2026',
       description: 'Leading a cross-functional team of 4 engineers to build AI-powered automation platforms.',
