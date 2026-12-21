@@ -71,7 +71,7 @@ export const Navigation = () => {
           GitHub
         </motion.a>
       </div>
-    </motion.nav>
+    </motion.nav>,
 
         {/* CTA Button */}
         <motion.a
