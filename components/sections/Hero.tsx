@@ -73,8 +73,8 @@ export const Hero = () => {
             {/* Headline */}
             <motion.div variants={itemVariants}>
               <p className="text-xl md:text-2xl text-gray-300 font-light leading-relaxed">
-                AI & Full-Stack Engineer @{' '}
-                <span className="text-cyber-blue font-semibold">Shubhstra Tech</span>
+                AI & Full-Stack Engineer {' '}
+                <span className="text-cyber-blue font-semibold"></span>
               </p>
               <p className="text-gray-500 text-sm mt-2 font-mono">
                 Building production-grade AI solutions with Next.js & cutting-edge LLMs
