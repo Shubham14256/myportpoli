@@ -5,19 +5,20 @@ import { motion } from 'framer-motion'
 
 export const Experience = () => {
   const experiences = [
-    {
-      title: 'FullStack Engineer & Lead Developer',
-      company: 'Shubhstra Tech Services',
-      duration: 'Oct 2024 - Sep 2026',
-      description: 'Leading a cross-functional team of 4 engineers to build AI-powered automation platforms.',
-      highlights: [
-        'Engineered an AI-powered WhatsApp CRM & Automation Bot for healthcare using Next.js and Gemini API',
-        'Integrated Meta Cloud API, Webhooks, and Supabase for seamless data orchestration',
-        'Delivered production-grade platforms with sub-second load times and 40% SEO improvement',
-        'Govt. Regulated MSME (ISO Compliant)',
-      ],
-      tech: ['Next.js', 'Gemini API', 'Supabase', 'Webhooks', 'TypeScript'],
-    },
+  {
+  title: 'Full-Stack Developer',
+  company: 'Shubhstra Tech Services',
+  // TODO: GitHub cha pahila commit kadhi ahe te baghun start date match kara
+  duration: 'Oct 2025 - Dec 2026',
+  description: 'Building a WhatsApp automation platform for clinics, and websites for local businesses.',
+  highlights: [
+    'Built a WhatsApp platform for clinics: booking, reminders, missed-call follow-ups, queue tokens and Gemini-assisted replies, tested with real WhatsApp numbers',
+    'Node.js and Express backend for Meta WhatsApp Cloud API webhooks with HMAC signature verification, on Supabase PostgreSQL',
+    'Spring Boot (Java 17) reminder worker using an outbox, leases, retries with backoff and a dead-letter table, covered by JUnit tests',
+    'Next.js and TypeScript doctor dashboard with Supabase Auth, doctor-scoped APIs, Row Level Security and live chat that can pause the AI',
+  ],
+  tech: ['Node.js', 'Java', 'Spring Boot', 'Next.js', 'Supabase', 'PostgreSQL', 'TypeScript'],
+},
     // {
     //   title: 'IT Specialist',
     //   company: 'Vodafone Idea Limited',
