@@ -149,10 +149,10 @@ export const Achievements = () => {
           className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-20 pt-16 border-t border-cyber-blue/10"
         >
           {[
-            { label: 'Years of Experience', value: '2+' },
-            { label: 'Projects Shipped', value: '15+' },
-            { label: 'Team Members Led', value: '4' },
-            { label: 'Lines of Code', value: '50K+' },
+             { label: 'Services in Shubhstra', value: '3' },
+             { label: 'Automated Test Files', value: '14' },
+             { label: 'Scheduled Jobs', value: '4' },
+             { label: 'Projects Built', value: '5' },
           ].map((stat, idx) => (
             <motion.div
               key={idx}
