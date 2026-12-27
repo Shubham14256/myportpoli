@@ -84,12 +84,12 @@ export const Hero = () => {
             {/* Description */}
             <motion.div variants={itemVariants} className="max-w-md">
               <p className="text-gray-400 leading-relaxed text-sm md:text-base">
-                I am a CS undergrad obsessed with building highly scalable
-                backend systems and autonomous AI architectures. In my sophomore year, I
-                founded Shubhstra Tech to bridge the gap between academic theory and real-
-                world execution. Today, I combine a founder&apos;s bias for action with an
-                engineer&apos;s rigor for code quality.
-                Actively seeking Software Engineering Internships in high-velocity startups.
+               I&apos;m a third-year B.E. IT student in Pune who likes building things people
+actually use, and fixing them when they break. My main project is  a
+WhatsApp platform for clinics: signed webhooks, reminders that can&apos;t be lost
+or sent twice, and a doctor dashboard. I&apos;m looking for a backend or
+full-stack internship (India or remote) where I can learn how production
+systems are run.
               </p>
             </motion.div>
 
